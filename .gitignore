@@ -1,0 +1,26 @@
+# Environment secrets
+.env
+*.env
+!*.env.example
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

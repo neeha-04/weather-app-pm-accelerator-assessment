@@ -1,0 +1,30 @@
+# One-command local run for anyone reviewing this project:
+#
+#   1. Copy backend/.env.example to backend/.env and add your OpenWeatherMap key
+#   2. Run:  docker-compose up --build
+#   3. Open: http://localhost:5173
+#
+# No Node.js or Python installation needed on the reviewer's machine - just Docker.
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - ./backend/.env
+    volumes:
+      - backend_data:/app
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://localhost:5000/api
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  backend_data:
