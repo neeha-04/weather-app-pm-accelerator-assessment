@@ -2,10 +2,12 @@
 
 Built by **Neeharika Shakthivelan** for the PM Accelerator AI Engineer Intern Technical Assessment (Full Stack: Tech Assessment #1 + #2).
 
-🔗 **Live app:** https://weather-app-pm-accelerator-assessment-1.onrender.com
-🔗 **Backend API:** https://weather-app-pm-accelerator-assessment.onrender.com
+## 🔗 Live App
+**https://weather-app-pm-accelerator-assessment-1.onrender.com**
 
-> Note: both services are hosted on Render's free tier. If the backend has been idle, the first request may take 30–60 seconds while it spins back up.
+This is the only link you need to open — it's the full working app (frontend + backend connected). The backend runs separately behind the scenes at its own Render service, but it's not something you need to visit directly.
+
+> Note: hosted on Render's free tier. If the app has been idle, the first request may take 30–60 seconds while the backend spins back up.
 
 ---
 
