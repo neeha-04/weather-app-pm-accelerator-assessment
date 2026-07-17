@@ -33,6 +33,7 @@ from reportlab.platypus import (
     SimpleDocTemplate, Table, TableStyle, Paragraph, Spacer, HRFlowable, PageBreak,
 )
 
+
 load_dotenv()
 
 app = Flask(__name__)
@@ -322,6 +323,14 @@ def build_weather_response(geo, current, forecast, units):
 # ---------------------------------------------------------------------------
 # Weather endpoints (used by both Tech Assessment #1 and #2)
 # ---------------------------------------------------------------------------
+@app.route("/")
+def home():
+    return {
+        "status": "running",
+        "message": "Weather App Backend is Live!",
+        "author": "Neeharika Shakthivelan"
+    }
+
 @app.route("/api/weather", methods=["GET"])
 def get_weather():
     """Current weather + 5-day forecast for a free-text location or 'lat,lon'."""
